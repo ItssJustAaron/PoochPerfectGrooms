@@ -1,5 +1,5 @@
-.banner{display:block;background:#DBCED7}
-.banner img{display:block;margin:auto;width:100%;height:auto;max-height:clamp(170px,28vh,320px);object-fit:contain}
+.banner{display:block;background:#ffe0e8;line-height:0;padding:14px 0 0}
+.banner img{display:block;margin:auto;width:min(87%,1210px);height:auto;max-height:clamp(150px,27vh,300px);object-fit:contain;object-position:center bottom}
 .photo>img{aspect-ratio:1;object-fit:cover;touch-action:pan-y;transition:opacity .25s}
 .photo .pager{position:absolute;top:calc(100% + 6px);left:50%;transform:translateX(-50%);align-items:center;gap:6px;white-space:nowrap;font-size:14px;font-weight:700}
 .pager:not([hidden]){display:flex}

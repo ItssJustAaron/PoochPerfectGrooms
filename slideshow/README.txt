@@ -1,0 +1,1 @@
+Upload JPG, PNG, AVIF or WebP photos here and commit to main. Use numbered filenames to set the order. Square photos with the face near the centre work best. Keep 01-dog.png as the initial image or replace it with a PNG of the same name.
